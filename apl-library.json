@@ -1,0 +1,20 @@
+{
+  "name": "pytest_container",
+  "package": "pytest-container",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_container للغة APL",
+  "description": "مكتبة pytest_container للغة APL. كلمات عربية للغة APL تلف حزمة pytest_container.",
+  "entry": "pytest_container_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-container"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_container"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_container"
+}
